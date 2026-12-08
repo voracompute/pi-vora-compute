@@ -1,0 +1,48 @@
+{
+  "name": "pi-vora-compute",
+  "version": "1.0.0",
+  "description": "Vora Compute model provider extension for Pi Coding Agent — EU-hosted open-weight models (Qwen4 35B-A3B, 1M context) with zero API prompt retention.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://voracompute.com/inference",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/voracompute/pi-vora-compute.git"
+  },
+  "bugs": {
+    "url": "https://github.com/voracompute/pi-vora-compute/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "pi-coding-agent",
+    "ai-provider",
+    "openai-compatible",
+    "vora",
+    "vora-compute",
+    "qwen4",
+    "eu-ai"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/index.test.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
